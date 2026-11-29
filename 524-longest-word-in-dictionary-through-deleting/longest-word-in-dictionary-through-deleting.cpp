@@ -7,7 +7,7 @@ public:
         for(int i=0 ; i<dict.size() ; i++) {
             int k=0 ; 
             int j=0 ;
-            string st = dict[i] ; 
+            const string& st = dict[i] ; 
             while(k<s.length() && j<dict[i].length()) {
                if(dict[i][j] == s[k]) {
                     k++ ; 
@@ -18,12 +18,7 @@ public:
                }     
             }
             if(j == dict[i].size()) {
-               if(st.length() == ans.length() ) {
-                if(st < ans) {
-                    ans = st ; 
-                }
-               }
-               if(st.length() > ans.length()) {
+               if(st.length() > ans.length() || (st.length() == ans.length() && ans > st)) {
                 ans = st ; 
                }
 
