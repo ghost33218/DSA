@@ -2,7 +2,7 @@ class Solution {
 public:
     string findLongestWord(string s, vector<string>& dict) {
         string ans = "" ; 
-        int maximum = 0 ;
+        
 
         for(int i=0 ; i<dict.size() ; i++) {
             int k=0 ; 
